@@ -1,4 +1,4 @@
-*Hyrpland-Module Pylovara-FileManager PFM* Nutzbar ab 6/2025 Beta
+EntwicklungsStatus *Hyrpland-Module Pylovara-FileManager PFM* Nutzbar ab 6/2025 Beta
 
     „Ordnung ist, wenn du immer weißt, wo deine Dateien sind –
     Geschwindigkeit ist, wenn du sie auch direkt öffnen kannst.“
@@ -19,13 +19,21 @@ Es kombiniert die Suche, Navigation und direkte Nutzung von Dateien mit einem mo
 🏗️ Struktur von Pylovara
 
 Hyprland-Module/
+
 └── Pylovara-FileManager/
+
     ├── ExtraSearch/       # Erweiterte Suchfunktionen
+    |
     ├── ExtraSystem/       # Logik & Spezialtools (z.B. pylo)
+    |
     ├── KernModul/         # Hauptverwaltung & Skriptsteuerung
+    |
     ├── Kern_Modul_Backup/ # Sicherheitskopien der Kern-Module
+    |
     ├── Search/            # Automatisch erkannte ls*.sh Skripte
+    |
     ├── Logs/              # Fehler- und Debug-Logs
+    |
     └── Readme.txt         # Dokumentation
 
 *Wie funktioniert Pylovara?*
