@@ -91,12 +91,12 @@ User-Archlinux $~ pylo UserScripts/- beispiel.sh cat
 ----
 
 Was passiert?
-- /usr/include/ wird als Arbeitsverzeichnis fixiert.
-- ares_version.h wird in diesem Ordner gesucht.
+- /.config/hypr/ wird als Arbeitsverzeichnis fixiert.
+- beispiel.sh wird in diesem Ordner gefunden.
 - cat wird direkt auf die Datei angewendet.
 
 
-Hauptmodule & Funktionen
+Hauptmodule       &   Funktionen
 
 Modul	              Funktion
 aliasloader.sh	      Lädt alle ls*.sh-Skripte als Aliase.
