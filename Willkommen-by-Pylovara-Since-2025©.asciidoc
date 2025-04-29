@@ -57,6 +57,10 @@ User-Archlinux $~ cd ~/.config/hypr/UserScripts
 User-Archlinux/.config/hypr/UserScripts $~ ls | less | ls -a | tree 
 (zeigt alles)
 
+Shell Normal Option 2 : 
+
+User-Archlinux $~ tree ~/.config/hypr/UserScripts (aber immer noch die länger eingabe und weg)
+
 
 Shell Pylovara Style -->(p)<-- :
 
