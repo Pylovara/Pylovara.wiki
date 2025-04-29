@@ -6,9 +6,9 @@ EntwicklungsStatus *Hyrpland-Module Pylovara-FileManager PFM* Nutzbar ab 6/2025 
 🔥 Was ist Pylovara?
 
 Ein universelles, systemweite File- und Skriptmanagement-Tool für Power-User.
-
+----
     | Modula | Komplett Anpassbar | per pylo Oder p ansprechbar | 
-
+----
 
 es ermöglicht:
 ----
@@ -49,10 +49,11 @@ Beispiel:
 
 lsupdate.sh  → wird als Alias "update" geladen
 (lsbackup.sh  → wird als Alias "backup" geladen)
-
+----
 Shell Normal :
 
-User-Archlinux $~ cd ~/.config/hypr/UserScripts 
+User-Archlinux $~ cd ~/.config/hypr/UserScripts
+ 
 User-Archlinux/.config/hypr/UserScripts $~ ls | less | ls -a | tree 
 (zeigt alles)
 
@@ -61,14 +62,14 @@ Shell Pylovara Style -->(p)<-- :
 
 User-Archlinux $~ puserscripts 
 (zeigt alles)
-
+----
 Wichtig : Ohne Verzeichnis wechsel
 
 
 2️⃣ Universelle Dateisuche & Fixierung pylo (das Gegenstück für alles)
 
 Mit pylo können Dateien in beliebigen Ordnern systemweit fixiert werden, ohne cd zu benutzen.
-
+----
 Shell Normal : 
 
 User-Archlinux/.config/hypr/UserScripts $~ beispiel.sh cat | nano | vim
@@ -81,7 +82,7 @@ User-Archlinux $~ cat ~/.config/hypr/UserScripts/beispiel.sh
 pylo Style : 
 
 User-Archlinux $~ pylo UserScripts/- beispiel.sh cat
-
+----
 
 Was passiert?
 - /usr/include/ wird als Arbeitsverzeichnis fixiert.
@@ -106,7 +107,7 @@ pylohelp.sh	      Erweiterte pylo-Version mit Debugging & Logging.
 
 Mit pylo können Dateien in beliebigen Ordnern systemweit fixiert werden, ohne cd zu benutzen.
 
-
+----
 Shell Normal:
 
 User-Archlinux $~ cd ~/.config/hypr/UserScripts 
@@ -133,13 +134,13 @@ User-Archlinux $~ pylo UserScripts/- beispiel.sh rm ~/home/beispiel.sh
 
 User-Archlinux $~ pylo UserScripts/- beispiel.sh mdir ~/home/work && cp beispiel.sh
 
-
+----
 
 💡 Egal ob du Kernel-Header suchst oder Logs bereinigst – Pylovara macht es schnell & elegant.
-
+----
 🔗 Projektseite:
-➡️ GitHub: Pylovara
-
+➡️ GitHub: https://github.com/Pylovara/Hyprland-Module
+----
 
 🛠️ Installation
 1️⃣ Abhängigkeiten die bei installation mit installiert werden
@@ -175,6 +176,18 @@ Dann:
 - Jeden Tag um 03:00 Uhr werden alte Logs bereinigt.
 - Debugging & Fehlersuche
 
+----
+Zukunftspläne für Pylovara
+
+- Mehr Dateitypen direkt erkennen (nicht nur ls*.sh)
+- Erweiterte Such- und Filterfunktionen (z.B. pylo --search keyword)
+- GUI-Integration als Bonus für schnelle Navigation
+- Optimierung für extrem große Dateisysteme
+- pylovara.conf | pylo.conf für globale Einstellungen wie Standardpfade, Themes oder tree-Optionen.
+- eigenen Terminal + Integration aller Kitty = New Shell of HighsSpeed 
+- Guis - Zusatz Ordner für eigene startbare Dinge - ExtraSearch für Dev Level | Kernel |
+----
+LabFactory : 
 Falls Probleme auftreten, kannst du die entwicklerfreundliche Version von pylo nutzen:
 
 pylohelp /usr/include/- ares_version.h cat
@@ -186,15 +199,4 @@ Falls du Kernmodule wiederherstellen musst:
 bash ~/.config/hypr/Hyprland-Module/Pylovara-FileManager/KernModul/restore_kernmodule.sh
 
 Setzt alle Module zurück, falls ein Fehler passiert ist.
-
-
-Zukunftspläne für Pylovara
-
-- Mehr Dateitypen direkt erkennen (nicht nur ls*.sh)
-- Erweiterte Such- und Filterfunktionen (z.B. pylo --search keyword)
-- GUI-Integration als Bonus für schnelle Navigation
-- Optimierung für extrem große Dateisysteme
-- pylovara.conf | pylo.conf für globale Einstellungen wie Standardpfade, Themes oder tree-Optionen.
-- eigenen Terminal + Integration aller Kitty = New Shell of HighsSpeed 
-- Guis - Zusatz Ordner für eigene startbare Dinge - ExtraSearch für Dev Level | Kernel |
-
+----
