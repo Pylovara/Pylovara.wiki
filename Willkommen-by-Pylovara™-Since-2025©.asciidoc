@@ -208,3 +208,7 @@ bash ~/.config/hypr/Hyprland-Module/Pylovara-FileManager/KernModul/restore_kernm
 
 Setzt alle Module zurück, falls ein Fehler passiert ist.
 ----
+
+
+
+Copyright © 2025 Thomas Zimmermann | Pylovara™
