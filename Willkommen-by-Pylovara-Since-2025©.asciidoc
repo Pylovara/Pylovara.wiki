@@ -180,5 +180,7 @@ Zukunftspläne für Pylovara
 - Erweiterte Such- und Filterfunktionen (z.B. pylo --search keyword)
 - GUI-Integration als Bonus für schnelle Navigation
 - Optimierung für extrem große Dateisysteme
-- eigenen Terminal + Integration aller Kitty
+- pylovara.conf | pylo.conf für globale Einstellungen wie Standardpfade, Themes oder tree-Optionen.
+- eigenen Terminal + Integration aller Kitty = New Shell of HighsSpeed 
+- Guis - Zusatz Ordner für eigene startbare Dinge - ExtraSearch für Dev Level | Kernel |
 
