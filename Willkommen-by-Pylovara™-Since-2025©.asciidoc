@@ -1,11 +1,11 @@
 EntwicklungsStatus *Hyrpland-Module Pylovara-FileManager PFM* Nutzbar ab 6/2025 Beta
-
+----
     „Ordnung ist, wenn du immer weißt, wo deine Dateien sind –
     Geschwindigkeit ist, wenn du sie auch direkt öffnen kannst.“
             - Arch Philosophie ' to Keep It Simple '
+----
 
-
-🔥 Was ist Pylovara?
+Was ist Pylovara™?
 
 Ein universelles, systemweite File- und Skriptmanagement-Tool für Power-User.
 ----
@@ -20,7 +20,8 @@ Logs und Fehlerberichte sauber zu halten.
 ----
 
 Es kombiniert die Suche, Navigation und direkte Nutzung von Dateien mit einem modularen Shell-Framework, das sich elegant in UNIX-Umgebungen einfügt.
-🏗️ Struktur von Pylovara
+
+Struktur von Pylovara™
 
 Hyprland-Module/
 
@@ -129,7 +130,7 @@ User-Archlinux $~ cat | nano | vim | rm  ~/.config/hypr/UserScripts/beispiel.sh
 
 
 
-Pylovara (p) + pylo :
+Pylovara™ (p) + pylo :
 
 User-Archlinux $~ puserscripts 
 (zeigt alles)
@@ -142,7 +143,7 @@ User-Archlinux $~ pylo UserScripts/- beispiel.sh mdir ~/home/work && cp beispiel
 
 ----
 
-💡 Egal ob du Kernel-Header suchst oder Logs bereinigst – Pylovara macht es schnell & elegant.
+💡 Egal ob du Kernel-Header suchst oder Logs bereinigst – Pylovara™ macht es schnell & elegant.
 ----
 🔗 Projektseite:
 ➡️ GitHub: https://github.com/Pylovara/Hyprland-Module
@@ -183,7 +184,7 @@ Dann:
 - Debugging & Fehlersuche
 
 ----
-Zukunftspläne für Pylovara
+Zukunftspläne für Pylovara™
 
 - Mehr Dateitypen direkt erkennen (nicht nur ls*.sh)
 - Erweiterte Such- und Filterfunktionen (z.B. pylo --search keyword)
