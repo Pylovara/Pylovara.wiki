@@ -6,7 +6,9 @@ EntwicklungsStatus *Hyrpland-Module Pylovara-FileManager PFM* Nutzbar ab 6/2025 
 🔥 Was ist Pylovara?
 
 Ein universelles, systemweite File- und Skriptmanagement-Tool für Power-User.
+
     | Modula | Komplett Anpassbar | per pylo Oder p ansprechbar | 
+
 
 es ermöglicht:
 ----
