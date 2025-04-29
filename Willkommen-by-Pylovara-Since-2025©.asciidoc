@@ -70,7 +70,7 @@ User-Archlinux $~ cat ~/.config/hypr/UserScripts/beispiel.sh
 
 pylo Style : 
 
-User-Archlinux $~ pylo /usr/include/- ares_version.h cat
+User-Archlinux $~ pylo UserScripts/- beispiel.sh cat
 
 
 Was passiert?
@@ -118,8 +118,12 @@ User-Archlinux $~ puserscripts
 (zeigt alles)
 
 User-Archlinux $~ pylo UserScripts/- beispiel.sh cp ~/home && cat
+
 User-Archlinux $~ pylo UserScripts/- beispiel.sh rm ~/home/beispiel.sh
+
 User-Archlinux $~ pylo UserScripts/- beispiel.sh mdir ~/home/work && cp beispiel.sh
+
+
 
 💡 Egal ob du Kernel-Header suchst oder Logs bereinigst – Pylovara macht es schnell & elegant.
 
