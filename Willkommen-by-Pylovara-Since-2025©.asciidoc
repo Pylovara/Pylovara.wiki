@@ -190,6 +190,7 @@ Zukunftspläne für Pylovara
 - pylovara.conf | pylo.conf für globale Einstellungen wie Standardpfade, Themes oder tree-Optionen.
 - eigenen Terminal + Integration aller Kitty = New Shell of HighsSpeed 
 - Guis - Zusatz Ordner für eigene startbare Dinge - ExtraSearch für Dev Level | Kernel |
+- und p oder pylo ist erst der anfang , da hört der spaß noch lange nicht auf !!!!
 ----
 LabFactory : 
 Falls Probleme auftreten, kannst du die entwicklerfreundliche Version von pylo nutzen:
