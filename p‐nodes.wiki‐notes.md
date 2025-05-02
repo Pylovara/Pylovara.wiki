@@ -56,9 +56,9 @@ Nutzung:aliaslist.p-nodes
 
 Gibt eine formatierte Liste der aktiven Aliase aus:
 
----------------------------
+---
  Pylovara-Aliasübersicht
----------------------------
+---
 pdownloads
 pmusik
 pdev
