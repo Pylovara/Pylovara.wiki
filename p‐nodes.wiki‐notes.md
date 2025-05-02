@@ -18,6 +18,7 @@ Beschreibung: Dieses Skript erstellt farbige Header mit Informationen wie Verzei
 Nutzung:HeaderMaker.p-nodes
 
 Zeigt einen formatierten Header mit Verzeichnisinformationen an.
+
 Code-Auszug:show_header() {
   volume_raw=$(du -sh . | cut -f1)
   current_path=$(pwd)
@@ -34,14 +35,23 @@ Code-Auszug:show_header() {
 }
 
 
-Abhängigkeiten: Benötigt bc und find für die Größenberechnung und Verzeichnissuche.
-Verweis: Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
+Abhängigkeiten: 
+
+Benötigt bc und find für die Größenberechnung und Verzeichnissuche.
+
+Verweis: 
+
+Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
 
 aliaslist.p-nodes
 
-Pfad: /Pylovara-FileManager-System/P-Module/aliaslist.p-nodes
+Pfad: 
+/Pylovara-FileManager-System/P-Module/aliaslist.p-nodes
 Funktion: Listet alle verfügbaren Shell-Aliase auf.
-Beschreibung: Zeigt eine sortierte Übersicht aller Aliase, die nicht mit _ oder __ beginnen, und dient zur Überprüfung der durch aliasloader.p-nodes geladenen Aliase (z. B. pdownloads, pmusik).
+
+Beschreibung: 
+
+Zeigt eine sortierte Übersicht aller Aliase, die nicht mit _ oder __ beginnen, und dient zur Überprüfung der durch aliasloader.p-nodes geladenen Aliase (z. B. pdownloads, pmusik).
 Nutzung:aliaslist.p-nodes
 
 Gibt eine formatierte Liste der aktiven Aliase aus:
@@ -64,8 +74,13 @@ Siehe [p-search.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-Sys
 
 aliasloader.p-nodes
 
-Pfad: /Pylovara-FileManager-System/P-Search/aliasloader.p-nodes
-Funktion: Lädt p*.p-notes-Skripte als Shell-Aliase.
+Pfad: 
+
+/Pylovara-FileManager-System/P-Search/aliasloader.p-nodes
+
+Funktion: 
+
+Lädt p*.p-notes-Skripte als Shell-Aliase.
 Beschreibung: Durchsucht das P-Search-Verzeichnis nach ausführbaren p*.p-notes-Dateien und definiert sie als Aliase (z. B. pdownloads, pmusik). Nicht-ausführbare Dateien werden protokolliert.
 Nutzung:aliasloader.p-nodes
 
@@ -86,8 +101,13 @@ Siehe [p-search.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-Sys
 
 clean_logs.p-nodes
 
-Pfad: /Pylovara-FileManager-System/P-Module/clean_logs.p-nodes
-Funktion: Automatische Bereinigung von Log-Dateien.
+Pfad: 
+
+/Pylovara-FileManager-System/P-Module/clean_logs.p-nodes
+
+Funktion: 
+
+Automatische Bereinigung von Log-Dateien.
 Beschreibung: Löscht Log-Dateien in /Pylovara-FileManager-System/P-Error, die älter als 7 Tage sind. Das Skript ist robust und gibt farbige Statusmeldungen aus (Grün für Erfolg, Rot für Fehler).
 Nutzung:clean_logs.p-nodes
 
@@ -109,9 +129,15 @@ Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-Sys
 
 errorlog.p-nodes
 
-Pfad: /Pylovara-FileManager-System/P-Module/errorlog.p-nodes
+Pfad: 
+
+/Pylovara-FileManager-System/P-Module/errorlog.p-nodes
+
 Funktion: Einfacher Fehler-Logger.
-Beschreibung: Protokolliert Fehler in /Pylovara-FileManager-System/P-Error mit Zeitstempel, Fehlerbeschreibung und betroffenem Skript. Jeder Eintrag wird in einer neuen Datei errorlog_<timestamp>.log gespeichert.
+
+Beschreibung: 
+
+Protokolliert Fehler in /Pylovara-FileManager-System/P-Error mit Zeitstempel, Fehlerbeschreibung und betroffenem Skript. Jeder Eintrag wird in einer neuen Datei errorlog_<timestamp>.log gespeichert.
 Nutzung:errorlog.p-nodes "Datei nicht gefunden" "script.sh"
 
 Ausgabe:[ FEHLER ] Datei nicht gefunden → Log: /Pylovara-FileManager-System/P-Error/errorlog_2025-05-03_1234.log
@@ -128,12 +154,18 @@ Code-Auszug:{
 
 Verweis: Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
 
-log_size_guard.p-nodes
+IN WORK : log_size_guard.p-nodes
 
-Pfad: /Pylovara-FileManager-System/P-Module/log_size_guard.p-nodes
-Funktion: Löscht Log-Dateien, die größer als 1,2 MB sind.
+Pfad: 
+
+/Pylovara-FileManager-System/P-Module/log_size_guard.p-nodes
+
+Funktion: 
+
+Löscht Log-Dateien, die größer als 1,2 MB sind.
 Beschreibung: Überwacht Log-Dateien in /Pylovara-FileManager-System/P-Error und löscht sie, wenn sie die Größengrenze von 1,2 MB überschreiten. Der Puffer kann bei Bedarf angepasst werden.
-Nutzung:log_size_guard.p-nodes
+
+Nutzung: log_size_guard.p-nodes
 
 Ausgabe:[ OK ] Großes Log gelöscht: errorlog_2025-05-03_1234.log
 
@@ -149,14 +181,24 @@ Code-Auszug:for logfile in "$log_dir"/*.log; do
 done
 
 
-Hinweis: Bei Problemen mit großen Logs den size_limit_kb-Wert in der Konfiguration erhöhen.
-Verweis: Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
+Hinweis: 
+
+Bei Problemen mit großen Logs den size_limit_kb-Wert in der Konfiguration erhöhen.
+
+Verweis: 
+
+Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
 
 pylovaracontrol.p-nodes
 
-Pfad: /Pylovara-FileManager-System/P-Module/pylovaracontrol.p-nodes
+Pfad: 
+
+/Pylovara-FileManager-System/P-Module/pylovaracontrol.p-nodes
 Funktion: Zentrale Steuerung für Alias-Management.
-Beschreibung: Führt aliasreset, aliasloader und aliaslist nacheinander aus, um Aliase zurückzusetzen, neu zu laden und anzuzeigen. Es dient als „One-Click“-Lösung für die Verwaltung der Pylovara-Umgebung.
+
+Beschreibung: 
+
+Führt aliasreset, aliasloader und aliaslist nacheinander aus, um Aliase zurückzusetzen, neu zu laden und anzuzeigen. Es dient als „One-Click“-Lösung für die Verwaltung der Pylovara-Umgebung.
 Nutzung:pylovaracontrol.p-nodes
 
 Ausgabe:
@@ -181,14 +223,22 @@ echo "[3] Aktive Aliase:"
 bash "$modul_dir/aliaslist.p-nodes"
 
 
-Hinweis: Der Pfad zu aliasreset.p-nodes muss korrekt sein (im Skript als modul_dir definiert).
+Hinweis: 
+
+Der Pfad zu aliasreset.p-nodes muss korrekt sein (im Skript als modul_dir definiert).
+
 Verweis: Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
 
 update_ls-scripts.p-nodes
 
-Pfad: /Pylovara-FileManager-System/P-Module/update_ls-scripts.p-nodes
+Pfad: 
+
+/Pylovara-FileManager-System/P-Module/update_ls-scripts.p-nodes
 Funktion: Aktualisiert ls*.sh-Skripte mit Header-Logik.
-Beschreibung: Fügt ls*.sh-Skripten im P-Module/Search-Verzeichnis die Logik von HeaderMaker.p-nodes hinzu, überspringt bereits aktualisierte Skripte und protokolliert Fehler in /Pylovara-FileManager-System/P-Error.
+
+Beschreibung: 
+
+Fügt ls*.sh-Skripten im P-Module/Search-Verzeichnis die Logik von HeaderMaker.p-nodes hinzu, überspringt bereits aktualisierte Skripte und protokolliert Fehler in /Pylovara-FileManager-System/P-Error.
 Nutzung:update_ls-scripts.p-nodes
 
 Ausgabe:→ aktualisiert: ls_example.sh
@@ -215,9 +265,14 @@ Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-Sys
 
 show-help.p-nodes
 
-Pfad: /Pylovara-FileManager-System/P-Module/show-help.p-nodes
+Pfad: 
+
+/Pylovara-FileManager-System/P-Module/show-help.p-nodes
 Funktion: Dynamische CLI-Hilfe für p-Module.
-Beschreibung: Parst die [main]-Sektion aus /Pylovara-FileManager-System/Pylovara-DirectoryManager/cli-hilfsausgabe.pv.conf und zeigt Hilfeinformationen, Module, Pfade, Systemstatus oder setzt die Umgebung zurück. Unterstützt folgende Optionen:
+
+Beschreibung: 
+
+Parst die [main]-Sektion aus /Pylovara-FileManager-System/Pylovara-DirectoryManager/cli-hilfsausgabe.pv.conf und zeigt Hilfeinformationen, Module, Pfade, Systemstatus oder setzt die Umgebung zurück. Unterstützt folgende Optionen:
 --help: Zeigt Hilfe für alle p-Module.
 --modules: Listet alle .p-nodes, .pylo-nodes, .nano-nodes.
 --dir: Zeigt Pfadzuweisungen aus pv-dir.
@@ -249,10 +304,17 @@ Code-Auszug:case "$1" in
     ;;
 
 
-Verweis: Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
+Verweis: 
+
+Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
 
 p-module.wiki-notes
 
-Pfad: /Pylovara-FileManager-System/P-Module/p-module.wiki-notes
+Pfad: 
+
+/Pylovara-FileManager-System/P-Module/p-module.wiki-notes
 Funktion: Dokumentation und Entwurf der p-Module.
-Beschreibung: Enthält eine Übersicht der Struktur und Funktionen des P-Module-Verzeichnisses sowie Details zu den .p-nodes. 
+
+Beschreibung: 
+
+Enthält eine Übersicht der Struktur und Funktionen des P-Module-Verzeichnisses sowie Details zu den .p-nodes. 
