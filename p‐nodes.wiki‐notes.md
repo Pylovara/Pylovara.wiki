@@ -44,7 +44,9 @@ Funktion: Listet alle verfügbaren Shell-Aliase auf.
 Beschreibung: Zeigt eine sortierte Übersicht aller Aliase, die nicht mit _ oder __ beginnen, und dient zur Überprüfung der durch aliasloader.p-nodes geladenen Aliase (z. B. pdownloads, pmusik).
 Nutzung:aliaslist.p-nodes
 
-Gibt eine formatierte Liste der aktiven Aliase aus:---------------------------
+Gibt eine formatierte Liste der aktiven Aliase aus:
+
+---------------------------
  Pylovara-Aliasübersicht
 ---------------------------
 pdownloads
@@ -151,7 +153,9 @@ Funktion: Zentrale Steuerung für Alias-Management.
 Beschreibung: Führt aliasreset, aliasloader und aliaslist nacheinander aus, um Aliase zurückzusetzen, neu zu laden und anzuzeigen. Es dient als „One-Click“-Lösung für die Verwaltung der Pylovara-Umgebung.
 Nutzung:pylovaracontrol.p-nodes
 
-Ausgabe:============================
+Ausgabe:
+
+============================
  Pylovara Alias-Tool
 ============================
 [1] Entferne alte Aliase:
