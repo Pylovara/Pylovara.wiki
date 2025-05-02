@@ -58,7 +58,9 @@ pdev
 Code-Auszug:compgen -a | grep -v '^_' | grep -v '^__' | sort
 
 
-Verweis: Siehe [p-search.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-search-wiki-notes) für Details zu P-Search.
+Verweis: 
+
+Siehe [p-search.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-search-wiki-notes) für Details zu P-Search.
 
 aliasloader.p-nodes
 
@@ -78,7 +80,9 @@ Code-Auszug:find "$SEARCH_DIR" -type f -name 'p*.p-notes' | while read -r f; do
 done
 
 
-Verweis: Siehe [p-search.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-search-wiki-notes).
+Verweis: 
+
+Siehe [p-search.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-search-wiki-notes).
 
 clean_logs.p-nodes
 
@@ -99,7 +103,9 @@ else
 fi
 
 
-Verweis: Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
+Verweis: 
+
+Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
 
 errorlog.p-nodes
 
@@ -203,7 +209,9 @@ Code-Auszug:for script in "Pylovara-FileManagerp/P-Module"/Search/ls*.sh; do
   } > "$temp"
 
 
-Verweis: Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
+Verweis: 
+
+Siehe [p-module.wiki-notes](https://github.com/Pylovara/Pylovara-FileManager-System/wiki/_new?wiki%5Bname%5D=_Sidebar#p-module-wiki-notes).
 
 show-help.p-nodes
 
