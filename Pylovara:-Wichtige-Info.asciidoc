@@ -1,0 +1,90 @@
+Pylovara wird kein GitHub-Wiki bekommen.
+Warum?
+Weil das Wiki-System bereits in Pylovara eingebaut ist.
+
+Wer wissen will, wie man es benutzt, richtet sich direkt ans Projekt:
+👉 [Pylovara GitHub Projekt](https://github.com/Pylovara/Pylovara)
+
+Wer auf vorgekaute Systeme steht, ist hier falsch.
+Pylovara ist kein Framework für Klick-Köche, 
+sondern ein modularer Unterbau für Menschen, 
+die wissen wollen, was läuft und warum.
+
+---
+
+Was ist Pylovara?
+
+Ein kontrollierbares KI-Basissystem auf Bash-Logik.
+Gebaut für autonome Steuerung, nicht für blinde Abhängigkeit.
+Du bestimmst den Kurs.
+Die AI dient , nicht andersherum.
+
+---
+
+Warum existiert das hier?
+
+Weil moderne Systeme dich zum Konsumenten machen.
+Pylovara macht dich wieder zum Operator.
+
+Es ersetzt kein Betriebssystem 
+es gibt dir ein zweites: dein eigenes.
+
+Modular, nachvollziehbar, kompromisslos.
+Pylovara ist gebaut für Menschen mit Anspruch.
+Für Systeme mit Tiefe.
+Für Kontrolle, ohne Konzernkorsett.
+
+---
+
+Warum diese Haltung?
+
+Pylovara ist kein GitHub-Programm.
+Es ist nicht abhängig von GitHub und gibt keine Verantwortung an Dritte ab.
+
+Ziel: Maximale Eigenständigkeit.
+Jederzeit portierbar. Jederzeit unabhängig.
+
+---
+
+Rechtlich klar:
+
+Das Klauen von Ideen ist grundsätzlich verboten und wird 
+von meiner Seite nachweislich richtig gestellt, egal welche Firma die Wahrheit verdreht
+– egal ob Firma, Startup oder Konzern.
+Die Pylovara.license-notes machen das unmissverständlich deutlich.
+
+---
+
+Für private Nutzer gilt:
+
+Ihr wollt keinen Buzzword-Bluff.
+Ihr wollt ein funktionierendes System
+und genau das bekommt ihr.
+
+---
+
+Sicherheit & Systemaufbau
+
+Jede Version ist nachweislich abgesichert, mehrfach.
+Alles, was du brauchst, steckt in Pylovara.
+Und nirgendwo sonst.
+
+---
+
+Kein Konzernprodukt
+
+- Pylovara ist kein Linux-Produkt
+- Kein Microsoft-Produkt
+- Kein Apple-Produkt
+
+Pylovara baut sich von unten rein.
+Wird eigenständig. Bleibt unabhängig.
+Mit Fist einbau in ArchLinux ....
+
+---
+
+mfg vom DEV
+
+---
+
+
